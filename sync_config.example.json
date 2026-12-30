@@ -1,0 +1,21 @@
+{
+  "project_root": "C:\\path\\to\\your\\workspace",
+  "sync_box": "G:\\My Drive\\AGY_Sync_Box",
+  "rclone_remote": "",
+  "backup_root": "C:\\Users\\<YourUser>\\.gemini\\antigravity_backups",
+  "watch_interval_sec": 3,
+  "machine_id": "DESKTOP-A",
+  "sync_projects": false,
+  "settle_delay_sec": 4,
+  "sync_config": true,
+  "sync_conversations": true,
+  "sync_deletions": true,
+  "sync_on_watch_start": true,
+  "notify_on_sync": true,
+  "rclone_bin": "rclone",
+  "agy_data_dir": "C:\\Users\\<YourUser>\\.gemini\\antigravity",
+  "cloud_backend": "local_folder",
+  "agy_config_dir": "C:\\Users\\<YourUser>\\.gemini\\config",
+  "sync_sensitive_config": false,
+  "path_mappings": {}
+}

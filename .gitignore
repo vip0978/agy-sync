@@ -1,0 +1,16 @@
+# 本机个人配置与守护运行日志（严禁提交）
+sync_config.json
+watcher.log
+watcher.log.*
+
+# Python 缓存与测试产物
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+
+# 系统临时文件
+.DS_Store
+Thumbs.db
